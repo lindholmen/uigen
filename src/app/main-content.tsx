@@ -51,6 +51,11 @@ export function MainContent({ user, project, isMockMode }: MainContentProps) {
                 <div className="flex-1 overflow-hidden">
                   <ChatInterface isMockMode={isMockMode} />
                 </div>
+
+                {/* Footer */}
+                <div className="px-6 py-2 border-t border-neutral-100 flex-shrink-0">
+                  <p className="text-xs text-neutral-400">© 2025–2026 @lindholmen</p>
+                </div>
               </div>
             </ResizablePanel>
 
